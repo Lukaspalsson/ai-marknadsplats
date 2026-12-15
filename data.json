@@ -1,0 +1,25 @@
+{
+  "updated_at": "Startdata",
+  "campaign_title": "Välkommen till AI-marknadsplatsen",
+  "campaign_text": "Kör GitHub Action för att låta Gemini uppdatera sortimentet med nya avtalsvaror.",
+  "products": [
+    {
+      "sku": "ART-1001",
+      "category": "Kontor & IT",
+      "badge": "Avtalsvara",
+      "name": "Ergonomisk vertikal mus Pro",
+      "description": "Förprogrammerad för långa systemkonfigurationspass utan handledströtthet.",
+      "price": 649,
+      "delivery": "1–2 arbetsdagar"
+    },
+    {
+      "sku": "ART-2044",
+      "category": "Fika & Paus",
+      "badge": "Nyhet",
+      "name": "Koffeinfritt bryggkaffe – Mellanrost 1 kg",
+      "description": "Fylligt ekologiskt kaffe för eftermiddagsmöten utan kvällspuls.",
+      "price": 189,
+      "delivery": "I lager (94 st)"
+    }
+  ]
+}
