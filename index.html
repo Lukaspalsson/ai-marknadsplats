@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marknadsplatsen – AI Sortimentslabb</title>
+  <style>
+    :root { --primary: #005b96; --accent: #008060; --bg: #f4f6f8; --card: #ffffff; --text: #1c2434; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+    header { background: var(--primary); color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 1.3rem; }
+    .cart-badge { background: rgba(255,255,255,0.2); padding: 0.4rem 0.9rem; border-radius: 999px; font-weight: 600; font-size: 0.9rem; }
+    .container { max-width: 1050px; margin: 1.5rem auto; padding: 0 1rem; }
+    .banner { background: #e6f2fa; border-left: 4px solid var(--primary); padding: 1rem 1.25rem; border-radius: 6px; margin-bottom: 1.5rem; }
+    .banner small { color: #555; display: block; margin-top: 0.3rem; }
+    .controls { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    input[type="search"] { flex: 1; min-width: 220px; padding: 0.65rem 1rem; border: 1px solid #ccd4dc; border-radius: 6px; font-size: 0.95rem; }
+    .filter-btn { background: white; border: 1px solid #ccd4dc; padding: 0.55rem 1rem; border-radius: 6px; cursor: pointer; font-weight: 500; }
+    .filter-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--card); border-radius: 10px; padding: 1.25rem; box-shadow: 0 2px 6px rgba(0,0,0,0.05); display: flex; flex-direction: column; justify-content: space-between; }
+    .tag { display: inline-block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 4px; background: #e0f2ec; color: var(--accent); margin-bottom: 0.6rem; }
+    .sku { font-family: monospace; color: #667; font-size: 0.8rem; }
+    .card h3 { margin: 0.4rem 0; font-size: 1.1rem; }
+    .card p { font-size: 0.9rem; color: #4a5568; line-height: 1.45; }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; padding-top: 0.8rem; border-top: 1px solid #edf2f7; }
+    .price { font-size: 1.15rem; font-weight: 700; }
+    .add-btn { background: var(--accent); color: white; border: none; padding: 0.5rem 0.9rem; border-radius: 6px; cursor: pointer; font-weight: 600; }
+    .add-btn:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Marknadsplatsen <span style="font-weight:400; opacity:0.8;">| AI-drivet sortiment</span></h1>
+    </div>
+    <div class="cart-badge">Varukorg: <span id="cart-count">0</span> st (<span id="cart-sum">0</span> kr)</div>
+  </header>
+
+  <div class="container">
+    <div class="banner">
+      <strong id="campaign-title">Laddar dagens kampanj...</strong>
+      <div id="campaign-text"></div>
+      <small id="updated-at"></small>
+    </div>
+
+    <div class="controls">
+      <input type="search" id="search" placeholder="Sök artikel, benämning eller kategori...">
+      <div id="category-buttons" style="display:flex; gap:0.5rem; flex-wrap:wrap;"></div>
+    </div>
+
+    <div class="grid" id="product-grid"></div>
+  </div>
+
+  <script>
+    let allProducts = [];
+    let activeCategory = 'Alla';
+    let cartCount = 0;
+    let cartSum = 0;
+
+    function addToCart(price) {
+      cartCount++;
+      cartSum += price;
+      document.getElementById('cart-count').textContent = cartCount;
+      document.getElementById('cart-sum').textContent = cartSum.toLocaleString('sv-SE');
+    }
+
+    function renderProducts() {
+      const q = document.getElementById('search').value.toLowerCase();
+      const grid = document.getElementById('product-grid');
+      grid.innerHTML = '';
+
+      allProducts
+        .filter(p => activeCategory === 'Alla' || p.category === activeCategory)
+        .filter(p => p.name.toLowerCase().includes(q) || p.description.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q))
+        .forEach(p => {
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.innerHTML = `
+            <div>
+              <span class="tag">${p.badge}</span>
+              <div class="sku">Art.nr: ${p.sku} • ${p.category}</div>
+              <h3>${p.name}</h3>
+              <p>${p.description}</p>
+            </div>
+            <div class="footer-row">
+              <div>
+                <div class="price">${p.price.toLocaleString('sv-SE')} kr</div>
+                <small style="color:#667;">${p.delivery}</small>
+              </div>
+              <button class="add-btn" onclick="addToCart(${p.price})">+ Lägg i korg</button>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+    }
+
+    fetch('./data.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        allProducts = data.products;
+        document.getElementById('campaign-title').textContent = data.campaign_title;
+        document.getElementById('campaign-text').textContent = data.campaign_text;
+        document.getElementById('updated-at').textContent = 'Sortiment uppdaterat av AI-agent: ' + data.updated_at;
+
+        const cats = ['Alla', ...new Set(allProducts.map(p => p.category))];
+        const btnWrap = document.getElementById('category-buttons');
+        cats.forEach(c => {
+          const btn = document.createElement('button');
+          btn.className = 'filter-btn' + (c === 'Alla' ? ' active' : '');
+          btn.textContent = c;
+          btn.onclick = () => {
+            activeCategory = c;
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderProducts();
+          };
+          btnWrap.appendChild(btn);
+        });
+
+        document.getElementById('search').addEventListener('input', renderProducts);
+        renderProducts();
+      });
+  </script>
+</body>
+</html>
