@@ -1,25 +1,61 @@
 {
-  "updated_at": "Startdata",
-  "campaign_title": "Välkommen till AI-marknadsplatsen",
-  "campaign_text": "Kör GitHub Action för att låta Gemini uppdatera sortimentet med nya avtalsvaror.",
+  "campaign_title": "Veckans avtalsnyheter: Optimera kontoret och driften",
+  "campaign_text": "Gemini har uppdaterat sortimentet med nya smarta och kaffedopade B2B-produkter för en smidigare vardag.",
   "products": [
     {
-      "sku": "ART-1001",
+      "sku": "ART-3012",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Ergonomisk vertikal mus Pro",
-      "description": "Förprogrammerad för långa systemkonfigurationspass utan handledströtthet.",
-      "price": 649,
-      "delivery": "1–2 arbetsdagar"
+      "name": "Mekanisk tysthets-tangentbord",
+      "description": "Blå brytare med ljuddämpning så att ingen hör dina aggressiva buggfixar.",
+      "price": 1299,
+      "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-2044",
-      "category": "Fika & Paus",
+      "sku": "ART-3015",
+      "category": "Kontor & IT",
+      "badge": "Miljöval",
+      "name": "Solcellsdriven skrivbordslampa",
+      "description": "Laddas av kontorets svaga lysrörsljus, perfekt för fönsterlösa kuber.",
+      "price": 450,
+      "delivery": "I lager (42 st)"
+    },
+    {
+      "sku": "ART-4102",
+      "category": "Drift & Verkstad",
+      "badge": "Kampanj",
+      "name": "Industriell silvertejp Pro X",
+      "description": "Lagar allt från trasiga serverrack till gnälliga chefskompisar.",
+      "price": 129,
+      "delivery": "I lager (500+ st)"
+    },
+    {
+      "sku": "ART-4188",
+      "category": "Drift & Verkstad",
+      "badge": "Avtalsvara",
+      "name": "Lasermätare 50m",
+      "description": "För exakta måtttagningar i trånga kabeldiken och serverrum.",
+      "price": 895,
+      "delivery": "2-3 arbetsdagar"
+    },
+    {
+      "sku": "ART-5099",
+      "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Koffeinfritt bryggkaffe – Mellanrost 1 kg",
-      "description": "Fylligt ekologiskt kaffe för eftermiddagsmöten utan kvällspuls.",
-      "price": 189,
-      "delivery": "I lager (94 st)"
+      "name": "Espressomaskin AutoBarista 3000",
+      "description": "Kräver tre felmeddelanden innan den brygger den perfekta måndagsbittern.",
+      "price": 6499,
+      "delivery": "Beställningsvara"
+    },
+    {
+      "sku": "ART-5120",
+      "category": "Paus & Ergonomi",
+      "badge": "Miljöval",
+      "name": "Ergonomisk balansbollstol",
+      "description": "Håll magmusklerna spända under nästa tre timmar långa budgetmöte.",
+      "price": 799,
+      "delivery": "1-2 arbetsdagar"
     }
-  ]
+  ],
+  "updated_at": "2026-12-15 18:58 UTC"
 }
