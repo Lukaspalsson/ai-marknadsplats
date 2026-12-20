@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Veckans avtalsnyheter: Optimera kontoret och driften",
-  "campaign_text": "Gemini har uppdaterat sortimentet med nya smarta och kaffedopade B2B-produkter för en smidigare vardag.",
+  "campaign_title": "Månadens inköpsfokus: Maximera effektiviteten",
+  "campaign_text": "Vi fyller på portalen med skarpa B2B-produkter som håller ordning på både utrustning och personal.",
   "products": [
     {
-      "sku": "ART-3012",
+      "sku": "ART-6011",
       "category": "Kontor & IT",
-      "badge": "Avtalsvara",
-      "name": "Mekanisk tysthets-tangentbord",
-      "description": "Blå brytare med ljuddämpning så att ingen hör dina aggressiva buggfixar.",
-      "price": 1299,
+      "badge": "Nyhet",
+      "name": "Störningsfri Noise-Cancelling-keps",
+      "description": "Indikerar rött för 'stör ej' och grönt för 'ja, jag vill prata om kaffemaskinen'.",
+      "price": 349,
       "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-3015",
+      "sku": "ART-6045",
       "category": "Kontor & IT",
-      "badge": "Miljöval",
-      "name": "Solcellsdriven skrivbordslampa",
-      "description": "Laddas av kontorets svaga lysrörsljus, perfekt för fönsterlösa kuber.",
-      "price": 450,
-      "delivery": "I lager (42 st)"
+      "badge": "Avtalsvara",
+      "name": "Kabelsamlare Ormbo Deluxe",
+      "description": "Slut på trassel under skrivbordet med självlysande buntband.",
+      "price": 199,
+      "delivery": "I lager (120 st)"
     },
     {
-      "sku": "ART-4102",
+      "sku": "ART-7201",
       "category": "Drift & Verkstad",
       "badge": "Kampanj",
-      "name": "Industriell silvertejp Pro X",
-      "description": "Lagar allt från trasiga serverrack till gnälliga chefskompisar.",
-      "price": 129,
-      "delivery": "I lager (500+ st)"
+      "name": "Multiverktyg 18-i-1",
+      "description": "Innehåller allt utom den skruvmejseln du faktiskt letar efter.",
+      "price": 599,
+      "delivery": "I lager (85 st)"
     },
     {
-      "sku": "ART-4188",
+      "sku": "ART-7330",
       "category": "Drift & Verkstad",
-      "badge": "Avtalsvara",
-      "name": "Lasermätare 50m",
-      "description": "För exakta måtttagningar i trånga kabeldiken och serverrum.",
-      "price": 895,
+      "badge": "Miljöval",
+      "name": "Uppladdningsbar LED-arbetsbelysning",
+      "description": "Lysa upp mörka vryor i källaren eller serverhallen i upp till 10 timmar.",
+      "price": 899,
       "delivery": "2-3 arbetsdagar"
     },
     {
-      "sku": "ART-5099",
+      "sku": "ART-8012",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Espressomaskin AutoBarista 3000",
-      "description": "Kräver tre felmeddelanden innan den brygger den perfekta måndagsbittern.",
-      "price": 6499,
-      "delivery": "Beställningsvara"
+      "name": "Termosmuggen som aldrig svalnar",
+      "description": "Håller kaffet brännheta till eftermiddagsmötet, vare sig du vill det eller ej.",
+      "price": 279,
+      "delivery": "I lager (210 st)"
     },
     {
-      "sku": "ART-5120",
+      "sku": "ART-8555",
       "category": "Paus & Ergonomi",
-      "badge": "Miljöval",
-      "name": "Ergonomisk balansbollstol",
-      "description": "Håll magmusklerna spända under nästa tre timmar långa budgetmöte.",
-      "price": 799,
+      "badge": "Avtalsvara",
+      "name": "Fotstöd med gungfunktion",
+      "description": "För den som vill ha lite vardagsmotion under skrivbordet.",
+      "price": 450,
       "delivery": "1-2 arbetsdagar"
     }
   ],
-  "updated_at": "2026-12-15 18:58 UTC"
+  "updated_at": "2026-12-20 10:21 UTC"
 }
