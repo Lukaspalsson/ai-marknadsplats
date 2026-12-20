@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proceedo Light – Rollportal</title>
+  <style>
+    :root { --primary:#005b96; --bg:#f4f6f8; --card:#fff; --text:#1c2434; --ok:#0f766e; --warn:#b45309; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); }
+    header { background:var(--primary); color:#fff; padding:1rem 1.5rem; display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; align-items:center; }
+    .roles { display:flex; gap:.5rem; flex-wrap:wrap; }
+    .role-btn { border:1px solid rgba(255,255,255,.35); background:transparent; color:#fff; padding:.45rem .8rem; border-radius:6px; cursor:pointer; font-weight:600; }
+    .role-btn.active { background:#fff; color:var(--primary); }
+    main { max-width:1100px; margin:1.5rem auto; padding:0 1rem; display:grid; gap:1.25rem; }
+    .card { background:var(--card); border-radius:10px; padding:1.25rem; box-shadow:0 3px 10px rgba(0,0,0,.06); }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th, td { text-align:left; padding:.6rem; border-bottom:1px solid #e5e7eb; }
+    button.action { background:var(--primary); color:#fff; border:0; padding:.45rem .75rem; border-radius:6px; cursor:pointer; font-weight:600; }
+    .pill { display:inline-block; padding:.2rem .55rem; border-radius:999px; font-size:.78rem; font-weight:700; background:#e2e8f0; }
+    .row-actions { display:flex; gap:.5rem; flex-wrap:wrap; margin-bottom:1rem; }
+    input, select { padding:.45rem .6rem; border:1px solid #cbd5e1; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <strong>Proceedo Light (Supabase)</strong>
+      <div id="role-subtitle" style="font-size:.85rem; opacity:.9;">Aktiv roll: Beställare</div>
+    </div>
+    <div class="roles" id="role-buttons">
+      <button class="role-btn active" data-role="requester">Beställare</button>
+      <button class="role-btn" data-role="approver">Attestant</button>
+      <button class="role-btn" data-role="supplier">Leverantör</button>
+      <button class="role-btn" data-role="admin">Admin</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" id="catalog-section">
+      <h2>Katalog & snabb-order</h2>
+      <div class="row-actions">
+        <input id="search-input" placeholder="Sök artikel, tagg eller kategori..." style="min-width:240px;" />
+        <button class="action" id="create-po-btn">Skapa testorder (PO)</button>
+      </div>
+      <table>
+        <thead><tr><th>SKU</th><th>Artikel</th><th>Kategori</th><th>Leverantör</th><th>Pris</th><th>Relaterat</th></tr></thead>
+        <tbody id="products-body"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Ordrar (PO)</h2>
+      <table>
+        <thead><tr><th>PO-nr</th><th>Beställare</th><th>Leverantör</th><th>Belopp</th><th>Status</th><th>Åtgärd</th></tr></thead>
+        <tbody id="orders-body"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Fakturor & matchning</h2>
+      <div class="row-actions">
+        <input id="inv-no" placeholder="Fakturanr (t.ex. INV-901)" />
+        <input id="inv-po" placeholder="PO-nr (t.ex. PO-1001)" />
+        <input id="inv-amount" type="number" step="0.01" placeholder="Belopp (SEK)" />
+        <button class="action" id="send-inv-btn">Skicka faktura & matcha</button>
+      </div>
+      <table>
+        <thead><tr><th>Fakturanr</th><th>PO-nr</th><th>Leverantör</th><th>Belopp</th><th>Matchning</th></tr></thead>
+        <tbody id="invoices-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="./supabase-config.js"></script>
+  <script>
+    const { url, publishableKey } = window.SUPABASE_CONFIG;
+    let currentRole = 'requester';
+    let productsCache = [];
+    let ordersCache = [];
+
+    const headers = {
+      'apikey': publishableKey,
+      'Authorization': `Bearer ${publishableKey}`,
+      'Content-Type': 'application/json',
+      'Prefer': 'return=representation'
+    };
+
+    async function sbGet(table, query = '') {
+      const res = await fetch(`${url}/rest/v1/${table}${query}`, { headers });
+      if (!res.ok) throw new Error(await res.text());
+      return res.json();
+    }
+
+    async function sbPost(table, payload) {
+      const res = await fetch(`${url}/rest/v1/${table}`, {
+        method: 'POST', headers, body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error(await res.text());
+      return res.json();
+    }
+
+    async function sbPatch(table, filter, payload) {
+      const res = await fetch(`${url}/rest/v1/${table}?${filter}`, {
+        method: 'PATCH', headers, body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error(await res.text());
+      return res.json();
+    }
+
+    function renderProducts() {
+      const q = document.getElementById('search-input').value.toLowerCase().trim();
+      const filtered = productsCache.filter(p =>
+        !q ||
+        p.title.toLowerCase().includes(q) ||
+        p.category_path.toLowerCase().includes(q) ||
+        (p.search_tags || []).some(t => t.toLowerCase().includes(q))
+      );
+      document.getElementById('products-body').innerHTML = filtered.map(p => `
+        <tr>
+          <td>${p.sku}</td>
+          <td>${p.title}</td>
+          <td>${p.category_path}</td>
+          <td>${p.supplier_name}</td>
+          <td>${Number(p.unit_price).toFixed(2)} SEK</td>
+          <td>${(p.related_skus || []).join(', ') || '-'}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderOrders() {
+      document.getElementById('orders-body').innerHTML = ordersCache.map(o => {
+        let btn = '';
+        if (currentRole === 'approver' && o.status === 'pending_approval') {
+          btn = `<button class="action" onclick="setOrderStatus('${o.id}','sent')">Attestera & skicka</button>`;
+        } else if (currentRole === 'requester' && o.status === 'sent') {
+          btn = `<button class="action" onclick="receiveOrder('${o.id}','${o.po_number}',${o.total_amount})">Kvittera leverans</button>`;
+        } else if (currentRole === 'admin' && o.status === 'draft') {
+          btn = `<button class="action" onclick="setOrderStatus('${o.id}','pending_approval')">Skicka till attest</button>`;
+        }
+        return `
+          <tr>
+            <td>${o.po_number}</td>
+            <td>${o.requester_email}</td>
+            <td>${o.supplier_name}</td>
+            <td>${Number(o.total_amount).toFixed(2)} SEK</td>
+            <td><span class="pill">${o.status}</span></td>
+            <td>${btn}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    async function setOrderStatus(id, status) {
+      await sbPatch('orders', `id=eq.${id}`, { status });
+      await refreshAll();
+    }
+
+    async function receiveOrder(id, poNumber, totalAmount) {
+      await sbPost('receipts', {
+        order_id: id,
+        received_by: 'bestallare@demo.se',
+        received_qty_ratio: 1.0,
+        note: `Kvitterad ${poNumber}`
+      });
+      await sbPatch('orders', `id=eq.${id}`, { status: 'received' });
+      await refreshAll();
+    }
+
+    document.getElementById('create-po-btn').addEventListener('click', async () => {
+      const poNumber = 'PO-' + Math.floor(1000 + Math.random() * 9000);
+      await sbPost('orders', {
+        po_number: poNumber,
+        requester_email: 'bestallare@demo.se',
+        approver_email: 'attestant@demo.se',
+        supplier_name: 'Bygg & Teknik AB',
+        status: 'pending_approval',
+        total_amount: 2380.00,
+        cost_center: '101'
+      });
+      await refreshAll();
+    });
+
+    document.getElementById('send-inv-btn').addEventListener('click', async () => {
+      const invNo = document.getElementById('inv-no').value.trim() || ('INV-' + Math.floor(100 + Math.random() * 899));
+      const poNo = document.getElementById('inv-po').value.trim();
+      const amount = Number(document.getElementById('inv-amount').value || 0);
+      const order = ordersCache.find(o => o.po_number === poNo);
+
+      let matchStatus = 'missing_po';
+      if (order) {
+        matchStatus = Math.abs(Number(order.total_amount) - amount) < 0.01 ? 'matched' : 'price_diff';
+      }
+
+      await sbPost('invoices', {
+        invoice_number: invNo,
+        po_number: poNo || 'SAKNAS',
+        supplier_name: order ? order.supplier_name : 'Okänd leverantör',
+        amount,
+        match_status: matchStatus
+      });
+      await refreshAll();
+    });
+
+    async function refreshAll() {
+      const [prods, ords, invs] = await Promise.all([
+        sbGet('products', '?order=sku.asc'),
+        sbGet('orders', '?order=created_at.desc'),
+        sbGet('invoices', '?order=created_at.desc')
+      ]);
+      productsCache = prods;
+      ordersCache = ords;
+      renderProducts();
+      renderOrders();
+      document.getElementById('invoices-body').innerHTML = invs.map(i => `
+        <tr>
+          <td>${i.invoice_number}</td>
+          <td>${i.po_number}</td>
+          <td>${i.supplier_name}</td>
+          <td>${Number(i.amount).toFixed(2)} SEK</td>
+          <td><span class="pill">${i.match_status}</span></td>
+        </tr>
+      `).join('');
+    }
+
+    document.getElementById('role-buttons').addEventListener('click', (e) => {
+      const btn = e.target.closest('.role-btn');
+      if (!btn) return;
+      currentRole = btn.dataset.role;
+      document.querySelectorAll('.role-btn').forEach(b => b.classList.toggle('active', b === btn));
+      document.getElementById('role-subtitle').textContent = `Aktiv roll: ${btn.textContent}`;
+      renderOrders();
+    });
+
+    document.getElementById('search-input').addEventListener('input', renderProducts);
+    refreshAll().catch(err => alert('Kunde inte läsa från Supabase: ' + err.message));
+  </script>
+</body>
+</html>
