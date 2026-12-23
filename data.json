@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Veckans uppdatering: Smarta lösningar för arbetsplatsen",
-  "campaign_text": "Vi fortsätter att fylla portalen med utvalda B2B-produkter som förenklar vardagen för både teamet och facility management.",
+  "campaign_title": "Veckans uppdatering: Effektivitet och välmående på jobbet",
+  "campaign_text": "Vi fyller på portalen med nya smarta inköp som höjer produktiviteten och sänker axlarna på kontoret.",
   "products": [
     {
-      "sku": "ART-9102",
+      "sku": "ART-8105",
       "category": "Kontor & IT",
       "badge": "Nyhet",
-      "name": "Ergonomisk vertikalmus för intensiva kalkylblad",
-      "description": "Avlastar handleden medan du febrilt scrollar igenom nästa kvartalsrapport.",
-      "price": 499,
+      "name": "Mekanisk snabbtangentbord med klickljud",
+      "description": "Garanterar att alla i korridoren hör hur hårt du jobbar med budgeten.",
+      "price": 899,
       "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-9144",
+      "sku": "ART-8162",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Skärmskydd med insynsskydd för öppna landskap",
-      "description": "Håller grannkontorets nyfikna blickar borta från dina privata tabeller.",
-      "price": 329,
-      "delivery": "I lager (75 st)"
+      "name": "Kabelkanal i aluminium för skrivbordskaoset",
+      "description": "Döljer effektivt spindelnätet av sladdar som har vuxit fram sedan 2019.",
+      "price": 249,
+      "delivery": "I lager (120 st)"
     },
     {
-      "sku": "ART-9210",
+      "sku": "ART-8230",
       "category": "Drift & Verkstad",
       "badge": "Kampanj",
-      "name": "Kraftfull däckmärkningstolk för säsongsskiftet",
-      "description": "Gör ordning på lagret snabbare än du hinner säga gummibyte.",
-      "price": 149,
-      "delivery": "I lager (200 st)"
+      "name": "Lasermätare med blåtand och kaxig precision",
+      "description": "Mäter väggar exakt på millimetern utan att du behöver bråka med långa måttband.",
+      "price": 1499,
+      "delivery": "I lager (45 st)"
     },
     {
-      "sku": "ART-9289",
+      "sku": "ART-8274",
       "category": "Drift & Verkstad",
       "badge": "Miljöval",
-      "name": "Återvunna skyddshandskar med nitrildopp",
-      "description": "Slitstarka handskar som räddar händerna utan att belasta planeten i onödan.",
-      "price": 250,
+      "name": "Kraftfulla papperslappar med biologiskt klister",
+      "description": "Post-it-lappar som håller koll på att-göra-listan utan onödig plastpaj.",
+      "price": 99,
       "delivery": "2-3 arbetsdagar"
     },
     {
-      "sku": "ART-9355",
+      "sku": "ART-8311",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Akustisk bordsbaffel med filtfinish",
-      "description": "Dämpar kaffemaskinens buller och kollegans högljudda telefonsamtal.",
-      "price": 1299,
+      "name": "LED-lampa med simulerat dagsljus",
+      "description": "Låtsas att det är solsken även när novembermörkret slukar kontorslandskapet.",
+      "price": 799,
       "delivery": "3-5 arbetsdagar"
     },
     {
-      "sku": "ART-9401",
+      "sku": "ART-8399",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Ergonomisk sittboll för aktivt kontorsliv",
-      "description": "Tränar bålen medan du låtsas lyssna på det långdragna måndagsmötet.",
-      "price": 699,
-      "delivery": "I lager (40 st)"
+      "name": "Termoskopp i stål med extrem vakuumteknik",
+      "description": "Håller kaffet varmt genom tre extrainsatta ledningsmöten på rad.",
+      "price": 349,
+      "delivery": "I lager (300 st)"
     }
   ],
-  "updated_at": "2026-12-20 13:01 UTC"
+  "updated_at": "2026-12-23 14:38 UTC"
 }
