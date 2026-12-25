@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Veckans uppdatering: Smarta inköp för en smidigare vardag",
-  "campaign_text": "Vi fyller på portalen med nya oumbärliga verktyg och kontorsprylar som håller ordning på både humör och materiel.",
+  "campaign_title": "Veckans fräscha påfyllning: Effektiva lösningar för arbetsplatsen",
+  "campaign_text": "Vi har uppdaterat portalen med nya smarta produkter som sätter fart på både produktivitet och kaffesuget på kontoret.",
   "products": [
     {
-      "sku": "ART-9102",
+      "sku": "ART-8401",
       "category": "Kontor & IT",
       "badge": "Nyhet",
-      "name": "Ergonomisk vertikalmus för trötta handleder",
-      "description": "Låter handen vila i ett naturligt handlingsläge så att du slipper kramp under långa excelfiler.",
-      "price": 599,
+      "name": "Brusreducerande trådlösa over-ear-hörlurar",
+      "description": "Stänger effektivt ute kollegans tuggande och högljudda telefonsamtal i det öppna landskapet.",
+      "price": 1799,
       "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-9145",
+      "sku": "ART-8422",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Sekretessfilter för bildskärm",
-      "description": "Ser till att grannen på tåget eller mötesrummet bara ser mörkt flimmer när du kollar inköpslistor.",
-      "price": 449,
-      "delivery": "I lager (85 st)"
+      "name": "Kompakt trådlös numerisk tangentbordsplatta",
+      "description": "Räddaren i nöden för den som sakner sifferdelen på sitt minimalistiska laptop-tangentbord.",
+      "price": 349,
+      "delivery": "I lager (120 st)"
     },
     {
-      "sku": "ART-9210",
+      "sku": "ART-8510",
       "category": "Drift & Verkstad",
       "badge": "Kampanj",
-      "name": "Kraftig verktygslåda med smart fackindelning",
-      "description": "Slukar allt från skruvdragare till tveksamma muttrar utan att knota.",
-      "price": 1299,
-      "delivery": "I lager (30 st)"
+      "name": "LED-arbetsstrålkastare med magnetfot",
+      "description": "Lysler upp de mörkaste skrymslen i verkstaden utan att dra slut på batteriet direkt.",
+      "price": 899,
+      "delivery": "I lager (45 st)"
     },
     {
-      "sku": "ART-9288",
+      "sku": "ART-8555",
       "category": "Drift & Verkstad",
       "badge": "Miljöval",
-      "name": "Återvunna skyddshandskar med greppvänlig latex",
-      "description": "Skyddar händerna i verkstaden samtidigt som du gör en insats för planeten.",
-      "price": 149,
+      "name": "Slitstark sorteringstub för spillolja och vätskor",
+      "description": "Tar hand om kladdet på golvet och är tillverkad av 100 procent återvunnet material.",
+      "price": 650,
       "delivery": "2-3 arbetsdagar"
     },
     {
-      "sku": "ART-9321",
+      "sku": "ART-8630",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Justerbar fotpall för bättre blodcirkulation",
-      "description": "Lyfter fötterna från golvet och räddar dig från rastlösa ben under långa eftermiddagar.",
-      "price": 499,
+      "name": "Ergonomisk balansstol för aktivt sittande",
+      "description": "Tränar magmusklerna medan du deltar i ännu ett oändligt digitalt möte.",
+      "price": 1499,
       "delivery": "3-5 arbetsdagar"
     },
     {
-      "sku": "ART-9377",
+      "sku": "ART-8699",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Bryggare för snabbkokat kaffe med termokanna",
-      "description": "Levererar livsvätska till hela teamet i ett rasande tempo innan kaffet svalnar.",
-      "price": 1899,
-      "delivery": "I lager (15 st)"
+      "name": "Elegant vattenkaraff med tillhörande glas",
+      "description": "Håller vattnet kallt och ger konferensbordet ett proffsigt intryck när kunden är på besök.",
+      "price": 299,
+      "delivery": "I lager (60 st)"
     }
   ],
-  "updated_at": "2026-12-24 14:37 UTC"
+  "updated_at": "2026-12-25 14:30 UTC"
 }
