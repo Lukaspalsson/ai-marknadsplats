@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Veckans fräscha påfyllning: Effektiva lösningar för arbetsplatsen",
-  "campaign_text": "Vi har uppdaterat portalen med nya smarta produkter som sätter fart på både produktivitet och kaffesuget på kontoret.",
+  "campaign_title": "Fart på verksamheten: Ergonomi, energi och smarta verktyg",
+  "campaign_text": "Vi har fyllt på portalen med nya oumbärliga produkter som räddar kontoret, verkstaden och fikarasten från onödigt krångel.",
   "products": [
     {
-      "sku": "ART-8401",
+      "sku": "ART-9102",
       "category": "Kontor & IT",
       "badge": "Nyhet",
-      "name": "Brusreducerande trådlösa over-ear-hörlurar",
-      "description": "Stänger effektivt ute kollegans tuggande och högljudda telefonsamtal i det öppna landskapet.",
-      "price": 1799,
+      "name": "Justerbart laptop-ställ i aluminium",
+      "description": "Lyfter skärmen till ögonhöjd och räddar nacken från att förvandlas till ett frågetecken under långa arbetsdagar.",
+      "price": 549,
       "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-8422",
+      "sku": "ART-9144",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Kompakt trådlös numerisk tangentbordsplatta",
-      "description": "Räddaren i nöden för den som sakner sifferdelen på sitt minimalistiska laptop-tangentbord.",
-      "price": 349,
-      "delivery": "I lager (120 st)"
+      "name": "Ergonomisk vertikal mus för trötta handleder",
+      "description": "Får armen att vila i en naturlig handskakningsposition i stället för krampaktigt klickande.",
+      "price": 499,
+      "delivery": "I lager (85 st)"
     },
     {
-      "sku": "ART-8510",
+      "sku": "ART-9210",
       "category": "Drift & Verkstad",
       "badge": "Kampanj",
-      "name": "LED-arbetsstrålkastare med magnetfot",
-      "description": "Lysler upp de mörkaste skrymslen i verkstaden utan att dra slut på batteriet direkt.",
-      "price": 899,
-      "delivery": "I lager (45 st)"
+      "name": "Kraftfull batteridriven mutterdragare",
+      "description": "Lossar även de mest fastrostade bultar utan att du behöver slita ut axeln.",
+      "price": 2299,
+      "delivery": "2-4 arbetsdagar"
     },
     {
-      "sku": "ART-8555",
+      "sku": "ART-9288",
       "category": "Drift & Verkstad",
       "badge": "Miljöval",
-      "name": "Slitstark sorteringstub för spillolja och vätskor",
-      "description": "Tar hand om kladdet på golvet och är tillverkad av 100 procent återvunnet material.",
-      "price": 650,
-      "delivery": "2-3 arbetsdagar"
+      "name": "Återanvändbara absorptionsdukar på roll",
+      "description": "Suger upp olja och kemikalier snabbare än en kontorsråtta dricker klockan-tio-kaffe.",
+      "price": 389,
+      "delivery": "I lager (150 st)"
     },
     {
-      "sku": "ART-8630",
+      "sku": "ART-9350",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Ergonomisk balansstol för aktivt sittande",
-      "description": "Tränar magmusklerna medan du deltar i ännu ett oändligt digitalt möte.",
-      "price": 1499,
-      "delivery": "3-5 arbetsdagar"
+      "name": "Smart termosmugg med vakuumisolering",
+      "description": "Håller kaffet rykande hett ända tills du äntligen hinner ta din första klunk klockan tre på eftermiddagen.",
+      "price": 279,
+      "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-8699",
+      "sku": "ART-9399",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Elegant vattenkaraff med tillhörande glas",
-      "description": "Håller vattnet kallt och ger konferensbordet ett proffsigt intryck när kunden är på besök.",
-      "price": 299,
-      "delivery": "I lager (60 st)"
+      "name": "Akustisk golvskärm för fokusytor",
+      "description": "Skapar en egen fredad zon runt skrivbordet när resten av kontoret diskuterar helgens bravader.",
+      "price": 3499,
+      "delivery": "5-7 arbetsdagar"
     }
   ],
-  "updated_at": "2026-12-25 14:30 UTC"
+  "updated_at": "2026-12-26 13:56 UTC"
 }
