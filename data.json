@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Fart på verksamheten: Ergonomi, energi och smarta verktyg",
-  "campaign_text": "Vi har fyllt på portalen med nya oumbärliga produkter som räddar kontoret, verkstaden och fikarasten från onödigt krångel.",
+  "campaign_title": "Nytt år, nya system: Full fart framåt i portalen",
+  "campaign_text": "Vi har uppdaterat hyllorna med fräscha tillskott som effektiviserar arbetsflödet och höjer mysfaktorn på jobbet.",
   "products": [
     {
-      "sku": "ART-9102",
+      "sku": "ART-8401",
       "category": "Kontor & IT",
       "badge": "Nyhet",
-      "name": "Justerbart laptop-ställ i aluminium",
-      "description": "Lyfter skärmen till ögonhöjd och räddar nacken från att förvandlas till ett frågetecken under långa arbetsdagar.",
-      "price": 549,
+      "name": "Trådlöst mekaniskt tangentbord med RGB",
+      "description": "Ger varje knapptryckning ett tillfredsställande klick och håller motivationen uppe under årets mörkaste möten.",
+      "price": 1299,
       "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-9144",
+      "sku": "ART-8422",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Ergonomisk vertikal mus för trötta handleder",
-      "description": "Får armen att vila i en naturlig handskakningsposition i stället för krampaktigt klickande.",
-      "price": 499,
-      "delivery": "I lager (85 st)"
+      "name": "Ultrawide böjd skärm 34 tum",
+      "description": "Plats för tre öppna Excel-ark samtidigt utan att du behöver kisa med ögonen.",
+      "price": 6499,
+      "delivery": "I lager (12 st)"
     },
     {
-      "sku": "ART-9210",
+      "sku": "ART-8510",
       "category": "Drift & Verkstad",
       "badge": "Kampanj",
-      "name": "Kraftfull batteridriven mutterdragare",
-      "description": "Lossar även de mest fastrostade bultar utan att du behöver slita ut axeln.",
-      "price": 2299,
-      "delivery": "2-4 arbetsdagar"
+      "name": "Kraftig verktygsvagn med 7 lådor",
+      "description": "Sväljer alla skiftnycklar du äger och håller ordning på verkstadens mest svårhittade grejer.",
+      "price": 4199,
+      "delivery": "3-5 arbetsdagar"
     },
     {
-      "sku": "ART-9288",
+      "sku": "ART-8555",
       "category": "Drift & Verkstad",
       "badge": "Miljöval",
-      "name": "Återanvändbara absorptionsdukar på roll",
-      "description": "Suger upp olja och kemikalier snabbare än en kontorsråtta dricker klockan-tio-kaffe.",
-      "price": 389,
-      "delivery": "I lager (150 st)"
+      "name": "LED-arbetsbelysning på stativ",
+      "description": "Lyser upp även de mörkaste hörn i lokalen och drar mindre ström än kaffebryggaren.",
+      "price": 1150,
+      "delivery": "I lager (45 st)"
     },
     {
-      "sku": "ART-9350",
+      "sku": "ART-8609",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Smart termosmugg med vakuumisolering",
-      "description": "Håller kaffet rykande hett ända tills du äntligen hinner ta din första klunk klockan tre på eftermiddagen.",
-      "price": 279,
+      "name": "Automatisk mjölkskummare för kontoret",
+      "description": "Förvandlar fredagsfikat till ett litet cafébesök och räddar morgonhumöret för hela avdelningen.",
+      "price": 899,
       "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-9399",
+      "sku": "ART-8672",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Akustisk golvskärm för fokusytor",
-      "description": "Skapar en egen fredad zon runt skrivbordet när resten av kontoret diskuterar helgens bravader.",
-      "price": 3499,
-      "delivery": "5-7 arbetsdagar"
+      "name": "Ergonomisk balansstol med gung",
+      "description": "Aktiverar bålen medan du sitter och lyssnar på utdragna statusmöten.",
+      "price": 1850,
+      "delivery": "2-4 arbetsdagar"
     }
   ],
-  "updated_at": "2026-12-26 13:56 UTC"
+  "updated_at": "2026-12-27 14:12 UTC"
 }
