@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Vårrusning i inköpsportalen: Uppgradera för maximal produktivitet",
-  "campaign_text": "Vi har fyllt på lagret med vassa nyheter som gör både kontoret och verkstaden redo för vårens utmaningar utan krångel.",
+  "campaign_title": "Sommarfeber på inköpsportalen: Utnda maxeffekt med nya inköp",
+  "campaign_text": "Vi laddar om inför årets varmaste månader med nya smarta produkter som håller både kyla, motivation och drifttakt på topp.",
   "products": [
     {
-      "sku": "ART-9102",
+      "sku": "ART-8401",
       "category": "Kontor & IT",
       "badge": "Nyhet",
-      "name": "Stöjsvag vertikal mus med blåtand",
-      "description": "Avlastar handleden perfekt och gör att du slipper väcka kollegan mittemot när du klickar dig igenom mailen.",
-      "price": 699,
-      "delivery": "1-2 arbetsdagar"
+      "name": "Ultrawid skärm 49 tum med kurvad OLED",
+      "description": "Ger dig så mycket skärmyta att du äntligen kan ha alla 47 excelfiler öppna samtidigt utan att få skavsår i ögonen.",
+      "price": 14995,
+      "delivery": "2-3 arbetsdagar"
     },
     {
-      "sku": "ART-9145",
+      "sku": "ART-8422",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Justerbart skrivbord med dubbla motorer",
-      "description": "Lyfter humöret och datorn från sittande till stående på tre sekunder utan irriterande vinande ljud.",
-      "price": 4995,
+      "name": "Trådlöst headset med aktiv brusreducering",
+      "description": "Stänger effektivt ute gubbarnas prat om gårdagens fotbollsmatch så att du faktiskt kan fokusera på rapporten.",
+      "price": 1899,
+      "delivery": "I lager (22 st)"
+    },
+    {
+      "sku": "ART-8510",
+      "category": "Drift & Verkstad",
+      "badge": "Kampanj",
+      "name": "Kraftfull pelarborrmaskin med laser",
+      "description": "Borrar rakt igenom stål som om det vore varmt smör och räddar dig från måndagsångesten i verkstaden.",
+      "price": 6499,
       "delivery": "3-5 arbetsdagar"
     },
     {
-      "sku": "ART-9210",
-      "category": "Drift & Verkstad",
-      "badge": "Kampanj",
-      "name": "Batteridriven mutterdragare med LED",
-      "description": "Ordnar fastrostade bultar på nolltid så att du slipper svära i verkstaden före lunch.",
-      "price": 2899,
-      "delivery": "I lager (8 st)"
-    },
-    {
-      "sku": "ART-9288",
+      "sku": "ART-8555",
       "category": "Drift & Verkstad",
       "badge": "Miljöval",
-      "name": "Robust sorteringsstation för restprodukter",
-      "description": "Gör det busenkelt att hålla ordning på plåtspill och plast utan att någon slänger kaffekoppen fel.",
-      "price": 3450,
-      "delivery": "2-4 arbetsdagar"
+      "name": "Solcellsdriven arbetsbelysning på stativ",
+      "description": "Lyser upp utomhusjobbet utan att du behöver dra tre kilometer skarvsladd över hela byggarbetsplatsen.",
+      "price": 3200,
+      "delivery": "I lager (5 st)"
     },
     {
-      "sku": "ART-9321",
+      "sku": "ART-8630",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Professionell espressomaskin med direktanslutning",
-      "description": "Brygger en dubbel espresso som väcker även den mest morgontröte projektledaren i tid till avstämningsmötet.",
-      "price": 12900,
-      "delivery": "1-3 arbetsdagar"
+      "name": "Kompakt ismaskin för kontorsköket",
+      "description": "Producerar tolvhundra iskuber i timmen och räddar eftermiddagen när kaffet inte längre gör jobbet.",
+      "price": 2495,
+      "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-9390",
+      "sku": "ART-8699",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Akustisk skärmvägg för öppet landskap",
-      "description": "Dämpar effektivt pratet från kaffemaskinen och skapar en egen fredad zon vid skrivbordet.",
-      "price": 2150,
-      "delivery": "I lager (15 st)"
+      "name": "Ergonomisk balansstol för aktiva möten",
+      "description": "Håller magmusklerna igång under de där ändlösa uppföljningsmötena som egentligen borde ha varit ett mejl.",
+      "price": 1650,
+      "delivery": "I lager (12 st)"
     }
   ],
-  "updated_at": "2026-12-28 17:28 UTC"
+  "updated_at": "2026-12-29 15:36 UTC"
 }
