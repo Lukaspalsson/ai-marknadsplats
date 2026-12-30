@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Sommarfeber på inköpsportalen: Utnda maxeffekt med nya inköp",
-  "campaign_text": "Vi laddar om inför årets varmaste månader med nya smarta produkter som håller både kyla, motivation och drifttakt på topp.",
+  "campaign_title": "Höstväxel på inköpsportalen: Effektivitet hela vägen in i kaklet",
+  "campaign_text": "Vi växlar upp tempot med nya oumbärliga produkter som håller ordning på papperstrycket, svetslågan och kaffebegäret på kontoret.",
   "products": [
     {
-      "sku": "ART-8401",
-      "category": "Kontor & IT",
-      "badge": "Nyhet",
-      "name": "Ultrawid skärm 49 tum med kurvad OLED",
-      "description": "Ger dig så mycket skärmyta att du äntligen kan ha alla 47 excelfiler öppna samtidigt utan att få skavsår i ögonen.",
-      "price": 14995,
-      "delivery": "2-3 arbetsdagar"
-    },
-    {
-      "sku": "ART-8422",
+      "sku": "ART-9102",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Trådlöst headset med aktiv brusreducering",
-      "description": "Stänger effektivt ute gubbarnas prat om gårdagens fotbollsmatch så att du faktiskt kan fokusera på rapporten.",
-      "price": 1899,
-      "delivery": "I lager (22 st)"
-    },
-    {
-      "sku": "ART-8510",
-      "category": "Drift & Verkstad",
-      "badge": "Kampanj",
-      "name": "Kraftfull pelarborrmaskin med laser",
-      "description": "Borrar rakt igenom stål som om det vore varmt smör och räddar dig från måndagsångesten i verkstaden.",
-      "price": 6499,
-      "delivery": "3-5 arbetsdagar"
-    },
-    {
-      "sku": "ART-8555",
-      "category": "Drift & Verkstad",
-      "badge": "Miljöval",
-      "name": "Solcellsdriven arbetsbelysning på stativ",
-      "description": "Lyser upp utomhusjobbet utan att du behöver dra tre kilometer skarvsladd över hela byggarbetsplatsen.",
-      "price": 3200,
-      "delivery": "I lager (5 st)"
-    },
-    {
-      "sku": "ART-8630",
-      "category": "Paus & Ergonomi",
-      "badge": "Nyhet",
-      "name": "Kompakt ismaskin för kontorsköket",
-      "description": "Producerar tolvhundra iskuber i timmen och räddar eftermiddagen när kaffet inte längre gör jobbet.",
-      "price": 2495,
+      "name": "Dokumentförstörare med militär sekretess",
+      "description": "Tuggar i sig allt från felaktiga budgetar till fika-scheman så att du kan sova lugnt om natten.",
+      "price": 2899,
       "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-8699",
+      "sku": "ART-9145",
+      "category": "Kontor & IT",
+      "badge": "Nyhet",
+      "name": "Ställbart höj- och sänkbart skrivbord XL",
+      "description": "Låter dig stå upp och demonstrera auktoritet under de mest svåra digitala mötena.",
+      "price": 6995,
+      "delivery": "3-5 arbetsdagar"
+    },
+    {
+      "sku": "ART-9210",
+      "category": "Drift & Verkstad",
+      "badge": "Kampanj",
+      "name": "Kraftig verkstadsvagn med 8 kullagrade lådor",
+      "description": "Rymmer alla skruvmejslar som annars försvinner på mystiska vägar under nattskiftet.",
+      "price": 4599,
+      "delivery": "I lager (14 st)"
+    },
+    {
+      "sku": "ART-9288",
+      "category": "Drift & Verkstad",
+      "badge": "Miljöval",
+      "name": "Uppladdningsbar LED-strålkastare med magnet",
+      "description": "Fäster stenhårt på maskinstommen och lyser upp de där skruvarna som alltid sitter i skuggan.",
+      "price": 1295,
+      "delivery": "I lager (30 st)"
+    },
+    {
+      "sku": "ART-9350",
+      "category": "Paus & Ergonomi",
+      "badge": "Nyhet",
+      "name": "Professionell espressomaskin för dygnetruntdrift",
+      "description": "Brygger en dubbel espresso så kraftfull att den väcker grannfastighetens revisor.",
+      "price": 12495,
+      "delivery": "2-4 arbetsdagar"
+    },
+    {
+      "sku": "ART-9399",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Ergonomisk balansstol för aktiva möten",
-      "description": "Håller magmusklerna igång under de där ändlösa uppföljningsmötena som egentligen borde ha varit ett mejl.",
-      "price": 1650,
-      "delivery": "I lager (12 st)"
+      "name": "Ergonomisk fotpall med gungfunktion",
+      "description": "Håller blodcirkulationen igång även när fredagströttheten slår till klockan elva på förmiddagen.",
+      "price": 895,
+      "delivery": "I lager (45 st)"
     }
   ],
-  "updated_at": "2026-12-29 15:36 UTC"
+  "updated_at": "2026-12-30 14:52 UTC"
 }
