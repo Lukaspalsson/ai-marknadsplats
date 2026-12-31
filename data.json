@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Höstväxel på inköpsportalen: Effektivitet hela vägen in i kaklet",
-  "campaign_text": "Vi växlar upp tempot med nya oumbärliga produkter som håller ordning på papperstrycket, svetslågan och kaffebegäret på kontoret.",
+  "campaign_title": "Vårstrider på inköpsportalen: Sätt fart på hjulen i maskinparken",
+  "campaign_text": "Vi laddar om för våren med nya oumbärliga produkter som rensar luften, håller koll på timmarna och mättar det eviga fikasuget.",
   "products": [
     {
-      "sku": "ART-9102",
-      "category": "Kontor & IT",
-      "badge": "Avtalsvara",
-      "name": "Dokumentförstörare med militär sekretess",
-      "description": "Tuggar i sig allt från felaktiga budgetar till fika-scheman så att du kan sova lugnt om natten.",
-      "price": 2899,
-      "delivery": "1-2 arbetsdagar"
-    },
-    {
-      "sku": "ART-9145",
+      "sku": "ART-8401",
       "category": "Kontor & IT",
       "badge": "Nyhet",
-      "name": "Ställbart höj- och sänkbart skrivbord XL",
-      "description": "Låter dig stå upp och demonstrera auktoritet under de mest svåra digitala mötena.",
-      "price": 6995,
+      "name": "Ultrawide skärm 49 tum för dubbla bokslut",
+      "description": "Ger dig tillräckligt med skärmyta för att visa tre Excel-ark och en strömmad brasa samtidigt.",
+      "price": 11495,
+      "delivery": "2-3 arbetsdagar"
+    },
+    {
+      "sku": "ART-8452",
+      "category": "Kontor & IT",
+      "badge": "Avtalsvara",
+      "name": "Ergonomiskt tangentbord med mekaniska brytare",
+      "description": "Låter dina arga mail klinka med ett tillfredsställande ljud som ekar genom kontorslandskapet.",
+      "price": 1499,
+      "delivery": "I lager (22 st)"
+    },
+    {
+      "sku": "ART-8510",
+      "category": "Drift & Verkstad",
+      "badge": "Kampanj",
+      "name": "Hydraulisk palldragare med våg",
+      "description": "Väger godset direkt på gaffeln så att du slipper gissa om lastbilen är överlastad.",
+      "price": 6295,
       "delivery": "3-5 arbetsdagar"
     },
     {
-      "sku": "ART-9210",
-      "category": "Drift & Verkstad",
-      "badge": "Kampanj",
-      "name": "Kraftig verkstadsvagn med 8 kullagrade lådor",
-      "description": "Rymmer alla skruvmejslar som annars försvinner på mystiska vägar under nattskiftet.",
-      "price": 4599,
-      "delivery": "I lager (14 st)"
-    },
-    {
-      "sku": "ART-9288",
+      "sku": "ART-8588",
       "category": "Drift & Verkstad",
       "badge": "Miljöval",
-      "name": "Uppladdningsbar LED-strålkastare med magnet",
-      "description": "Fäster stenhårt på maskinstommen och lyser upp de där skruvarna som alltid sitter i skuggan.",
-      "price": 1295,
-      "delivery": "I lager (30 st)"
+      "name": "Industriell dammsugare för grovsmuts",
+      "description": "Suger upp allt från metallspån till det där krossade glaset från fredagens kick-off.",
+      "price": 3895,
+      "delivery": "I lager (12 st)"
     },
     {
-      "sku": "ART-9350",
+      "sku": "ART-8620",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Professionell espressomaskin för dygnetruntdrift",
-      "description": "Brygger en dubbel espresso så kraftfull att den väcker grannfastighetens revisor.",
-      "price": 12495,
-      "delivery": "2-4 arbetsdagar"
+      "name": "Premium kaffebryggare med termoskanna",
+      "description": "Brygger åtta koppar rykande hett guld som räcker precis fram till nästa kaffekrasch.",
+      "price": 2495,
+      "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-9399",
+      "sku": "ART-8699",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Ergonomisk fotpall med gungfunktion",
-      "description": "Håller blodcirkulationen igång även när fredagströttheten slår till klockan elva på förmiddagen.",
-      "price": 895,
-      "delivery": "I lager (45 st)"
+      "name": "Städmaskin robot för korridorer",
+      "description": "Rullar runt och håller rent på nätterna medan du drömmer om reviderade budgetar.",
+      "price": 18995,
+      "delivery": "5-7 arbetsdagar"
     }
   ],
-  "updated_at": "2026-12-30 14:52 UTC"
+  "updated_at": "2026-12-31 15:03 UTC"
 }
