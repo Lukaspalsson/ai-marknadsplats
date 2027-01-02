@@ -1,61 +1,61 @@
 {
-  "campaign_title": "Höstväxling på inköpsportalen: Optimera driften innan kylan slår till",
-  "campaign_text": "Vi rustar upp lagret och korridorerna med utrustning som tål tuffa tag, håller kaffet varmt och ökar precisionen i varje beslut.",
+  "campaign_title": "Vårstrart på portalen: Fräscha upp utrustningen och slipa produktiviteten",
+  "campaign_text": "Vi fyller på lagret med smarta lösningar som håller motivationen uppe, driften rullande och fikapauserna på topp.",
   "products": [
     {
-      "sku": "ART-9102",
+      "sku": "ART-8401",
       "category": "Kontor & IT",
       "badge": "Nyhet",
-      "name": "Störningsfria brusreducerande over-ear-hörlurar",
-      "description": "Stänger effektivt ute plötsliga kontorsdiskussioner och grannavdelningens högljudda fredagsfika.",
-      "price": 2795,
-      "delivery": "1-2 arbetsdagar"
+      "name": "Bordsskärm för ökat fokus i landskap",
+      "description": "Dämpar ljud och skapar en egen liten fredad zon mitt i det öppna kontorslandskapets kaos.",
+      "price": 1895,
+      "delivery": "2-4 arbetsdagar"
     },
     {
-      "sku": "ART-9154",
+      "sku": "ART-8422",
       "category": "Kontor & IT",
       "badge": "Avtalsvara",
-      "name": "Höj- och sänkbart skrivbord med ekfaner",
-      "description": "Låter dig växla mellan sittande frustration och stående irritation under långa möten.",
-      "price": 6495,
+      "name": "Ergonomisk vertikalmus för trötta handleder",
+      "description": "Minskar kramptendenser i underarmen när du klickar dig igenom ändlösa godkännandeflöden.",
+      "price": 795,
+      "delivery": "I lager (14 st)"
+    },
+    {
+      "sku": "ART-8510",
+      "category": "Drift & Verkstad",
+      "badge": "Miljöval",
+      "name": "Kraftfull industridammsugare för vått och torrt",
+      "description": "Slukar det mesta som hamnar på verkstadsgolvet, utom borttappade 10-millimetershylsor.",
+      "price": 5495,
       "delivery": "3-5 arbetsdagar"
     },
     {
-      "sku": "ART-9220",
-      "category": "Drift & Verkstad",
-      "badge": "Miljöval",
-      "name": "Batteridriven gaffeltruck med snabbladdning",
-      "description": "Håller lagret igång tyst och utsläppsfritt, perfekt för hektiska morgonpass.",
-      "price": 89995,
-      "delivery": "7-10 arbetsdagar"
-    },
-    {
-      "sku": "ART-9288",
+      "sku": "ART-8578",
       "category": "Drift & Verkstad",
       "badge": "Kampanj",
-      "name": "Verktygsvagn i pulverlackerat stål",
-      "description": "Innehåller 150 delar som har en förmåga att försvinna precis när du behöver dem som mest.",
-      "price": 4595,
-      "delivery": "I lager (8 st)"
+      "name": "Robust skyddshjälm med integrerat visir",
+      "description": "Skyddar huvudet mot fallande föremål och resten av världen från din måndagsattityd.",
+      "price": 649,
+      "delivery": "I lager (22 st)"
     },
     {
-      "sku": "ART-9331",
+      "sku": "ART-8633",
       "category": "Paus & Ergonomi",
       "badge": "Nyhet",
-      "name": "Automatisk espressomaskin för helautomatiskt lugn",
-      "description": "Mal bönorna till perfektion och räddar måndagsmorgonen innan första ordet har sagts.",
-      "price": 12995,
-      "delivery": "I lager (5 st)"
+      "name": "Smart tablettbox med alarm för vitamintillskott",
+      "description": "Håller reda på C-vitamin och dunderhonung så att du orkar med eftermiddagens sista statusmöte.",
+      "price": 295,
+      "delivery": "1-2 arbetsdagar"
     },
     {
-      "sku": "ART-9399",
+      "sku": "ART-8699",
       "category": "Paus & Ergonomi",
       "badge": "Avtalsvara",
-      "name": "Ergonomisk sittbollsstol med tygöverdrag",
-      "description": "Tränar bålen medan du godkänner fakturor och kämpar för att inte rulla iväg.",
-      "price": 1295,
-      "delivery": "2-3 arbetsdagar"
+      "name": "Ljudisolerad telefonkiosk för öppna ytor",
+      "description": "Erbjuder en privat oas för hemliga leverantörssamtal och högljudda suckar.",
+      "price": 24995,
+      "delivery": "10-15 arbetsdagar"
     }
   ],
-  "updated_at": "2027-01-01 15:34 UTC"
+  "updated_at": "2027-01-02 14:14 UTC"
 }
